@@ -2,7 +2,7 @@ header{
     max-width: 1200px;
     margin: auto;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
 align-items: center;
 }
 header ul{display: flex;
@@ -15,3 +15,36 @@ gap: 40px;
 }
 header article{color: gray;
 line-height: 5px;}
+.remont{
+        background-image: url(./image/01.png);
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+       height: 580px;
+        color: white;
+}
+.one{border: none;
+background-color: #FB8500;
+color: white;
+padding: 10px;
+border-radius: 5px;}
+.two{
+    border: none;
+    color: #FB8500;
+    padding: 10px;
+    border-radius: 5px;
+}
+.remont p{width: 400px;}
+main{max-width: 1200px;
+margin: auto;}
+.rabota{text-align: center;
+margin-top: 50px;}
+.rabota p{font-size: 20px;}
+.rabota h1{font-size: 40px;}
+.rabota nav{width: 220px;}
+.rabota article{color: gray;}
+.rabota aside{display: flex;
+justify-content: center;
+gap: 30px;}
