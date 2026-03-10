@@ -1,0 +1,17 @@
+header{
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+}
+header ul{display: flex;
+list-style: none;
+gap: 15px;
+color: gray;
+}
+header nav{display: flex;
+gap: 40px;
+}
+header article{color: gray;
+line-height: 5px;}
