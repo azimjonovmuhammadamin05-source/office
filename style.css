@@ -19,6 +19,7 @@ line-height: 5px;}
         background-image: url(./image/01.png);
     background-repeat: no-repeat;
     display: flex;
+    text-align: center;
     justify-content: center;
     align-items: center;
     flex-direction: column;
@@ -48,3 +49,23 @@ margin-top: 50px;}
 .rabota aside{display: flex;
 justify-content: center;
 gap: 30px;}
+.business{background-image: url(./image/03.png);
+background-position: center;
+background-repeat: no-repeat;}
+.etap nav{display: flex;
+   
+  justify-content: center;
+    flex-direction: column;   
+font-size: 20px;}
+.prichina{
+   background-image: url(./image/bf8a40060807c258cf8e59f06ca2bac424b8729c.jpg); 
+   background-position: center;
+   height: 60%;
+   
+  
+}
+.prichina nav{
+    display: grid;
+    grid-template-columns: repeat(3,200px);
+   grid-template-rows: repeat(2,200px);
+}
